@@ -1,0 +1,11 @@
+com\fitnationclub\api\security\SecurityConfig.class
+com\fitnationclub\api\service\FaceMatchService$1.class
+com\fitnationclub\api\entity\WhatsAppReminderLog.class
+com\fitnationclub\api\service\WhatsAppReminderService.class
+com\fitnationclub\api\entity\WhatsAppReminderLog$WhatsAppReminderLogBuilder.class
+com\fitnationclub\api\service\WhatsAppReminderService$StatusResponse.class
+com\fitnationclub\api\repository\WhatsAppReminderLogRepository.class
+com\fitnationclub\api\service\MemberService$ValidityInfo.class
+com\fitnationclub\api\dto\AttendanceDtos$VerifyCheckInRequest.class
+com\fitnationclub\api\config\AppProperties$Whatsapp.class
+com\fitnationclub\api\service\WhatsAppReminderService$ReminderResult.class
