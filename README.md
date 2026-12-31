@@ -53,8 +53,24 @@ mvn spring-boot:run -Dspring-boot.run.profiles=dev
 Create database `Gym` in PostgreSQL (configured in [application.properties](src/main/resources/application.properties)):
 - `spring.datasource.url=jdbc:postgresql://localhost:5432/Gym`
 - `spring.datasource.username=postgres`
-- `spring.datasource.password=231303`
+- Set `DB_PASSWORD` to your local PostgreSQL password.
 - Override `JWT_SECRET` environment variable in production.
+
+### Render deployment
+
+Create a Docker Web Service with the directory containing Dockerfile as its root.
+Set these environment variables using your PostgreSQL connection details.
+
+| Variable | Value |
+|---|---|
+| SPRING_DATASOURCE_URL | `jdbc:postgresql://HOST:5432/DATABASE` |
+| SPRING_DATASOURCE_USERNAME | Database username |
+| DB_PASSWORD | Database password |
+| JWT_SECRET | A unique random secret of at least 32 bytes |
+
+Use the internal database host when available. Render supplies PORT.
+Keep the dev profile disabled. Mount persistent storage at `/app/uploads`
+with write access for UID 10001 to retain photos across deployments.
 
 ```bash
 cd backend
